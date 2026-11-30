@@ -55,6 +55,10 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/eclipse-theia/theia">🌐 Eclipse Theia</a></h3>
+      <p>Contributed to Theia’s browser-only mode, including workspace search, filesystem improvements, and build-time plugin support for IDEs that run without a backend.</p>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/riot/riot">⚡ Riot.js</a></h3>
       <p>Contributed bug fixes and regression tests to this lightweight, component-based UI library.</p>
     </td>

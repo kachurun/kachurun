@@ -26,14 +26,21 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/reforma-ai/clowdy">☁️ Clowdy</a></h3>
       <p>An open-source agentic development environment for coordinating coding agents, tasks, Git, and project files in one desktop workspace.</p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/solidjs-community/storybook">🧩 Storybook for SolidJS</a></h3>
       <p>A SolidJS integration for Storybook, powered by Vite. Built to make component development, docs, and testing feel smoother in the Solid ecosystem.</p>
       <a href="https://www.npmjs.com/package/storybook-solidjs-vite"><img src="https://img.shields.io/npm/dw/storybook-solidjs-vite?style=flat-square" alt="Storybook for SolidJS weekly npm downloads"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
+      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
+      <a href="https://www.npmjs.com/package/opfs-worker"><img src="https://img.shields.io/npm/dw/opfs-worker?style=flat-square" alt="OPFS Worker weekly npm downloads"></a>
     </td>
   </tr>
   <tr>
@@ -47,11 +54,6 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
-      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
-      <a href="https://www.npmjs.com/package/opfs-worker"><img src="https://img.shields.io/npm/dw/opfs-worker?style=flat-square" alt="OPFS Worker weekly npm downloads"></a>
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/riot/riot">⚡ Riot.js</a></h3>
       <p>Contributed bug fixes and regression tests to this lightweight, component-based UI library.</p>

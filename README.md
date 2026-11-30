@@ -16,7 +16,7 @@ At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for c
 
 At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 
-I maintain **[Storybook for SolidJS](https://github.com/solidjs-community/storybook)**, keeping it at full feature parity with Storybook so SolidJS developers can use the entire Storybook ecosystem. It’s a substantial undertaking as both projects continue to evolve.
+I maintain **[Storybook for SolidJS](https://github.com/solidjs-community/storybook)**, keeping it at full feature parity with Storybook so SolidJS developers can use the entire Storybook ecosystem.
 
 I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source agentic development environment that brings coding agents, Git, tasks, and project files into one desktop workspace. It’s built around the way I work: coordinating agents across parallel conversations and worktrees while keeping the context and progress visible.
 

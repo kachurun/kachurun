@@ -26,9 +26,13 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/reforma-ai/clowdy">☁️ Clowdy</a></h3>
       <p>An open-source agentic development environment for coordinating coding agents, tasks, Git, and project files in one desktop workspace.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://reforma.ai">✨ Reforma</a></h3>
+      <p>An AI-native platform for building web applications with a visual editor and coding agents.</p>
     </td>
   </tr>
   <tr>

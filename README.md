@@ -27,6 +27,16 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/reforma-ai/clowdy">☁️ Clowdy</a></h3>
+      <p>An open-source agentic development environment for coordinating coding agents, tasks, Git, and project files in one desktop workspace.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/solidjs-community/storybook">🧩 Storybook for SolidJS</a></h3>
+      <p>A SolidJS integration for Storybook, powered by Vite. Built to make component development, docs, and testing feel smoother in the Solid ecosystem.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/reforma-ai/briefback">⚙️ Briefback</a></h3>
       <p>A workflow for coding agents built around Grill: clarify the task, challenge assumptions, and settle decisions before implementation. Then plan, build, and review in stages.</p>
     </td>
@@ -37,18 +47,12 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/solidjs-community/storybook">🧩 Storybook for SolidJS</a></h3>
-      <p>A SolidJS integration for Storybook, powered by Vite. Built to make component development, docs, and testing feel smoother in the Solid ecosystem.</p>
+      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
+      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/riot/riot">⚡ Riot.js</a></h3>
       <p>Contributed bug fixes and regression tests to this lightweight, component-based UI library.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
-      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
     </td>
   </tr>
 </table>

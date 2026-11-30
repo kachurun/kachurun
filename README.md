@@ -12,7 +12,7 @@
 
 I build visual editors, developer tools, and AI agents. 
 
-At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. My work spans product architecture, editor design, and agent infrastructure.
+At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. As a co-founder, I work across the whole product, from the vision and user experience to the architecture and engineering that bring it to life.
 
 I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source agentic development environment that brings coding agents, Git, tasks, and project files into one desktop workspace. It’s built around the way I work: coordinating agents across parallel conversations and worktrees while keeping the context and progress visible.
 

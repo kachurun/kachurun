@@ -16,7 +16,7 @@ At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for c
 
 I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source agentic development environment that brings coding agents, Git, tasks, and project files into one desktop workspace. It’s built around the way I work: coordinating agents across parallel conversations and worktrees while keeping the context and progress visible.
 
-Clowdy helps me and my teams work across **3–5 projects at once**, orchestrating dozens of chats and hundreds of agents and shipping hundreds of commits a day.
+Clowdy helps me and my teams work across 3–5 projects at once, orchestrating dozens of chats and hundreds of agents and shipping hundreds of commits a day.
 
 At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 

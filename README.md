@@ -18,6 +18,8 @@ I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source age
 
 Clowdy helps me and my teams work across 3–5 projects at once, orchestrating dozens of chats and hundreds of agents and shipping hundreds of commits a day.
 
+![Commits this month](https://badges.pufler.dev/commits/monthly/kachurun)
+
 At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 
 ---

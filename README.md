@@ -2,7 +2,7 @@
 
 # Max Kachurin
 
-**Co-founder of [Reforma](https://reforma.ai) · Creator of [Clowdy](https://github.com/reforma-ai/clowdy)**
+**Co-founder of [Reforma](https://reforma.ai) · Creator of [Clowdy](https://clowdy.app)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kachurun/)
 [![Reforma](https://img.shields.io/badge/Reforma.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://reforma.ai)
@@ -43,6 +43,12 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
     <td width="50%" valign="top">
       <h3><a href="https://github.com/riot/riot">⚡ Riot.js</a></h3>
       <p>Contributed bug fixes and regression tests to this lightweight, component-based UI library.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
+      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
     </td>
   </tr>
 </table>

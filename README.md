@@ -1,8 +1,8 @@
 <div align="center">
 
-# Max Kachurin
+# Hey, I'm Max Kachurin
 
-**Co-founder of [Reforma](https://reforma.ai) · CTO at [Flexbe](https://flexbe.com)**
+**Co-founder of [Reforma](https://reforma.ai) · Creator of [Clowdy](https://clowdy.app) · Maintainer of [Storybook for SolidJS](https://github.com/solidjs-community/storybook) · CTO at [Flexbe](https://flexbe.com)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kachurun/)
 [![Reforma](https://img.shields.io/badge/Reforma.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://reforma.ai)
@@ -12,15 +12,37 @@
 
 I build visual editors, developer tools, and AI agents. 
 
-At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. My work spans product architecture, editor design, and agent infrastructure.
+At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. As a co-founder, I work across the whole product, from the vision and user experience to the architecture and engineering that bring it to life.
 
-At **[Flexbe](https://flexbe.com)**, I lead the engineering team behind a visual website builder we’ve grown from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
+I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source agentic development environment that brings coding agents, Git, tasks, and project files into one desktop workspace. It’s built around the way I work: coordinating agents across parallel conversations and worktrees while keeping the context and progress visible.
+
+Clowdy helps me and my teams work across **3–5 projects at once**, orchestrating dozens of chats and hundreds of agents and shipping hundreds of commits a day.
+
+At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 
 ---
 
 ## 🔧 Selected work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/reforma-ai/clowdy">☁️ Clowdy</a></h3>
+      <p>An open-source agentic development environment for coordinating coding agents, tasks, Git, and project files in one desktop workspace.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/solidjs-community/storybook">🧩 Storybook for SolidJS</a></h3>
+      <p>A SolidJS integration for Storybook, powered by Vite. Built to make component development, docs, and testing feel smoother in the Solid ecosystem.</p>
+      <a href="https://www.npmjs.com/package/storybook-solidjs-vite"><img src="https://img.shields.io/npm/dw/storybook-solidjs-vite?style=flat-square" alt="Storybook for SolidJS weekly npm downloads"></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/kachurun/opfs-worker">📁 OPFS Worker</a></h3>
+      <p>A Node.js-style filesystem for the browser, built on OPFS. It handles workers, concurrent access, streaming, and cross-tab coordination.</p>
+      <a href="https://www.npmjs.com/package/opfs-worker"><img src="https://img.shields.io/npm/dw/opfs-worker?style=flat-square" alt="OPFS Worker weekly npm downloads"></a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/reforma-ai/briefback">⚙️ Briefback</a></h3>
@@ -32,10 +54,6 @@ At **[Flexbe](https://flexbe.com)**, I lead the engineering team behind a visual
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/solidjs-community/storybook">🧩 Storybook for SolidJS</a></h3>
-      <p>A SolidJS integration for Storybook, powered by Vite. Built to make component development, docs, and testing feel smoother in the Solid ecosystem.</p>
-    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/riot/riot">⚡ Riot.js</a></h3>
       <p>Contributed bug fixes and regression tests to this lightweight, component-based UI library.</p>

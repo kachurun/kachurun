@@ -2,7 +2,7 @@
 
 # Max Kachurin
 
-**Co-founder of [Reforma](https://reforma.ai) · Previously CTO at [Flexbe](https://flexbe.com)**
+**Co-founder of [Reforma](https://reforma.ai) · Creator of Clowdy**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kachurun/)
 [![Reforma](https://img.shields.io/badge/Reforma.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://reforma.ai)

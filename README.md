@@ -2,7 +2,7 @@
 
 # Max Kachurin
 
-**Co-founder of [Reforma](https://reforma.ai) · Creator of Clowdy**
+**Co-founder of [Reforma](https://reforma.ai) · Creator of [Clowdy](https://github.com/reforma-ai/clowdy)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kachurun/)
 [![Reforma](https://img.shields.io/badge/Reforma.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://reforma.ai)
@@ -14,7 +14,9 @@ I build visual editors, developer tools, and AI agents.
 
 At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. My work spans product architecture, editor design, and agent infrastructure.
 
-I’m also building **Clowdy**, a desktop app for working with coding agents. It brings chats, tasks, agents, and documents together so you can follow the work as it happens.
+I created **[Clowdy](https://github.com/reforma-ai/clowdy)**, an open-source agentic development environment that brings coding agents, Git, tasks, and project files into one desktop workspace. It’s built around the way I work: coordinating agents across parallel conversations and worktrees while keeping the context and progress visible.
+
+Clowdy helps me and my teams work across **3–5 projects at once**, orchestrating dozens of chats and hundreds of agents and shipping hundreds of commits a day.
 
 At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 

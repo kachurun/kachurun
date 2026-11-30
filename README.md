@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hey, I'm Max Kachurin
+# Hey, I'm Max
 
 **Co-founder of [Reforma](https://reforma.ai) · Creator of [Clowdy](https://clowdy.app) · Maintainer of [Storybook for SolidJS](https://github.com/solidjs-community/storybook) · CTO at [Flexbe](https://flexbe.com)**
 
@@ -69,8 +69,8 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
 
 ## 🧠 What I care about
 
-- Building tools people actually use
-- Strong product thinking, not just clever code
-- Giving engineers the context to make good decisions
-- Shipping software that cuts through complexity
+- **Tools that expand what people can build** — from visual editors to environments where agents take on engineering work.
+- **Product thinking at every level** — understanding what people need and carrying that through to the details of the implementation.
+- **Context and autonomy** — giving engineers and agents what they need to make decisions and move work forward.
+- **Making complex work feel manageable** — bringing projects, decisions, and progress into view, even when a lot is happening at once.
   

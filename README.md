@@ -2,7 +2,7 @@
 
 # Max Kachurin
 
-**Co-founder of [Reforma](https://reforma.ai) · CTO at [Flexbe](https://flexbe.com)**
+**Co-founder of [Reforma](https://reforma.ai) · Previously CTO at [Flexbe](https://flexbe.com)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kachurun/)
 [![Reforma](https://img.shields.io/badge/Reforma.ai-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://reforma.ai)
@@ -14,7 +14,9 @@ I build visual editors, developer tools, and AI agents.
 
 At **[Reforma](https://reforma.ai)**, I’m building an AI-native platform for creating web applications with a visual editor and coding agents. My work spans product architecture, editor design, and agent infrastructure.
 
-At **[Flexbe](https://flexbe.com)**, I lead the engineering team behind a visual website builder we’ve grown from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
+I’m also building **Clowdy**, a desktop app for working with coding agents. It brings chats, tasks, agents, and documents together so you can follow the work as it happens.
+
+At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual website builder we grew from idea to product. I care about giving engineers enough context and autonomy to make good decisions.
 
 ---
 

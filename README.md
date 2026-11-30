@@ -75,8 +75,9 @@ At **[Flexbe](https://flexbe.com)**, I led the engineering team behind a visual 
 
 ## 🧠 What I care about
 
-- **Tools that expand what people can build** — from visual editors to environments where agents take on engineering work.
-- **Product thinking at every level** — understanding what people need and carrying that through to the details of the implementation.
+- **Building the whole thing.** I love taking an idea from the first sketch to a working product: shaping the experience, designing the architecture, and building the details that bring it all together.
+- **Seeing the product, not just the feature.** A feature only matters if it makes the product better. I care about how everything fits together and what the experience feels like for the people using it.
+- **Sweating the details.** Good software should look beautiful, feel effortless, and make complex things simple. The small things matter: spacing, transitions, the right words, and how an interaction feels.
+- **Building in the open.** I turn ideas and hard-won solutions into open-source tools that other developers can use, build on, and make their own.
 - **Context and autonomy** — giving engineers and agents what they need to make decisions and move work forward.
 - **Making complex work feel manageable** — bringing projects, decisions, and progress into view, even when a lot is happening at once.
-  
